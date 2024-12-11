@@ -16,7 +16,10 @@ TCP:
 
 * Lors de l'executions de la commande "links http://www.woodytoys.lab/" on voit que le port utilisé lors de l'echange est le port 80 qui est bien le 
 comportement voulu.
-* Par contre le meme port est utilisé pour "links http://blog.woodytoys.lab/" ce qui n'est pas de tout normale car c'est ce port qui nous rends le html du "WWW".
+* Par contre le meme port est utilisé pour "links http://blog.woodytoys.lab/" qui est correct pour HTTP, mais semble indiquer une absence de distinction entre les deux sous-domaines (www et blog) ou un le port de blog qui est mal configuré.
+
+## Apache2ctl -S
 
 # Description du problème
+
 # Proposition de solution
