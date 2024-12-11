@@ -7,6 +7,7 @@ Ici j'utilise la comande links pour identifié si on arrive bien a connecté.
 
 L'execution de ces deux commandes nous donne seulement la page WWW comme montrer au dessus alors que seulement le www devrait y connecté.
 # Collecte des symptômes
+Ici je fais une analyse de trace entre le switch et le serveur pour regarder les ports que les packets utilise.
 ![Screenshot 2024-12-11 181605](https://github.com/user-attachments/assets/d3f2efd2-ce04-40ae-a140-b42277231ff1)
 ![Screenshot 2024-12-11 182128](https://github.com/user-attachments/assets/b4e3414c-bfa2-4d57-a117-f6a291215aea)
 
