@@ -38,6 +38,6 @@ ys.lab.conf, et modifiez le port d’écoute :
 
 ![Screenshot 2024-12-11 191131](https://github.com/user-attachments/assets/0df2be47-f94e-4f4e-9ef2-af139ee8ed11)
 
-Apres avoir fais ca on voit ici que il fonctionne.
+Apres avoir fais ca on voit ici que ca fonctionne.
 
 ![Screenshot 2024-12-11 191301](https://github.com/user-attachments/assets/aed3450a-7163-4e35-9535-ab655b9c408c)
