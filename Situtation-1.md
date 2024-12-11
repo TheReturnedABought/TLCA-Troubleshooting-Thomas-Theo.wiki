@@ -30,7 +30,7 @@ Je fait la commande "apache2ctl -S" sur le serveur pour voir les ports utilisé.
 On voit ici que le blog a été configuré pour utilisé le port 8000 qui est different que le port utilisé pour la requete.
 
 # Description du problème
-Le sous-domaine blog.woodytoys.lab n'est pas accessible sur le port 80, car il est configuré pour fonctionner sur le port 8000. Cela signifie que les deux configurations sont bien distinctes, mais la requête envoyée pour http://blog.woodytoys.lab utilise le port 80 par défaut, ce qui entraîne une réponse incorrecte. Si vous utilisez une commande comme links http://blog.woodytoys.lab/, elle tente d'accéder à ce sous-domaine sur le port 80, ce qui explique pourquoi la page du web a été retourné. 
+Le sous-domaine blog.woodytoys.lab n'est pas accessible sur le port 80, car il est configuré pour fonctionner sur le port 8000. Cela signifie que les deux configurations sont bien distinctes et donc si vous utilisez une commande comme links http://blog.woodytoys.lab/, elle tente d'accéder à ce sous-domaine sur le port 80 et ignora le port 8000. Vue que le seul domaine sur le port 80 c'est le web elle retourne ceci. 
 
 # Proposition de solution
 Localisez le fichier de configuration dans /etc/apache2/sites-available/blog.woodyto
