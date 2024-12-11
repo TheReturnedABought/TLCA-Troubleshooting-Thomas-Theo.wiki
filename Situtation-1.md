@@ -20,7 +20,9 @@ comportement voulu.
 
 ## Apache2ctl -S
 Je fait la commande "apache2ctl -S" sur le serveur pour voir les ports utilisé.
+
 ![Screenshot 2024-12-11 190553](https://github.com/user-attachments/assets/c2156781-370d-416d-8f88-128c9e92a53e)
+
 On voit ici que le blog a été configuré pour utilisé le port 8000.
 
 # Description du problème
