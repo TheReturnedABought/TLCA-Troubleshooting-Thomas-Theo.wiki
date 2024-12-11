@@ -7,5 +7,15 @@ Ici j'utilise la comande links pour identifié si on arrive bien a connecté.
 
 L'execution de ces deux commandes nous donne seulement la page WWW comme montrer au dessus alors que seulement le www devrait y connecté.
 # Collecte des symptômes
+![Screenshot 2024-12-11 181605](https://github.com/user-attachments/assets/d3f2efd2-ce04-40ae-a140-b42277231ff1)
+![Screenshot 2024-12-11 182128](https://github.com/user-attachments/assets/b4e3414c-bfa2-4d57-a117-f6a291215aea)
+
+## Analyse:
+TCP:
+
+* Lors de l'executions de la commande "links http://www.woodytoys.lab/" on voit que le port utilisé lors de l'echange est le port 80 qui est bien le 
+comportement voulu.
+* Par contre le meme port est utilisé pour "links http://blog.woodytoys.lab/" ce qui n'est pas de tout normale car c'est ce port qui nous rends le html du "WWW".
+
 # Description du problème
 # Proposition de solution
