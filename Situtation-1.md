@@ -19,7 +19,15 @@ comportement voulu.
 * Par contre le meme port est utilisé pour "links http://blog.woodytoys.lab/" qui est correct pour HTTP, mais semble indiquer une absence de distinction entre les deux sous-domaines (www et blog) ou un le port de blog qui est mal configuré.
 
 ## Apache2ctl -S
+Je fait la commande "apache2ctl -S" sur le serveur pour voir les ports utilisé.
+![Screenshot 2024-12-11 190553](https://github.com/user-attachments/assets/c2156781-370d-416d-8f88-128c9e92a53e)
+On voit ici que le blog a été configuré pour utilisé le port 8000.
 
 # Description du problème
+Le sous-domaine blog.woodytoys.lab n'est pas accessible sur le port 80, car il est configuré pour fonctionner sur le port 8000. Cela signifie que les deux configurations sont bien distinctes, mais la requête envoyée pour http://blog.woodytoys.lab utilise le port 80 par défaut, ce qui entraîne une réponse incorrecte. Si vous utilisez une commande comme links http://blog.woodytoys.lab/, elle tente d'accéder à ce sous-domaine sur le port 80, ce qui explique pourquoi cela ne fonctionne pas comme prévu. 
 
 # Proposition de solution
+Localisez le fichier de configuration dans /etc/apache2/sites-available/blog.woodyto
+ys.lab.conf, et modifiez le port d’écoute : 
+
+![Screenshot 2024-12-11 191131](https://github.com/user-attachments/assets/0df2be47-f94e-4f4e-9ef2-af139ee8ed11)
