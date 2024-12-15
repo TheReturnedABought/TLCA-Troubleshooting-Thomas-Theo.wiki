@@ -37,5 +37,6 @@ Renommer la ligne home.html en index.html, ou bien renommer le fichier index.htm
 
 Après avoir redémarré le service, tout refonctionne correctement.
 
+![Capture d’écran du 2024-12-15 02-30-14](https://github.com/user-attachments/assets/d0c35c69-9288-42b3-b830-130e945476ca)
 
 
