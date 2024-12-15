@@ -23,7 +23,7 @@ Et tout est correct, pas de problème.
 Donc ce qui ressort, c'est que le fichier n'est pas trouvé alors qu'il existe bel et bien. Le blog n'est pas affecté par ces problèmes et le fichier de base apache2.conf est correct.
 
 # Description du problème 
-Le problème semble assez clair : le serveur www ne trouve pas le fichier index.html. Cependant, lorsque l'on précise dans l'URL qu'on veut le fichier, il nous est bien envoyé, ce qui signifie qu'il existe bel et bien. L'hypothèse la plus probable est que le fichier a été mal configuré (mauvais nom, mauvaise commande, etc.).
+Le problème m'a donné matière à réfléchir car un peu complexe. Le serveur www ne trouve pas le fichier index.html. Cependant, lorsque l'on précise dans l'URL qu'on veut le fichier, il nous est bien envoyé, ce qui signifie qu'il existe bel et bien. C'est qu'il est pas au bon endroit ou que le nom du fichier qui est censé rechercher le fichier html est mauvais (mauvais non ou directive inexistante)
 
 J'ai vérifié dans la configuration du site www et, en effet, dans la directive DirectoryIndex, la valeur spécifiée est home.html. La même directive se trouve dans le fichier dir.conf, mais cette fois-ci avec le bon fichier : index.html.
 
